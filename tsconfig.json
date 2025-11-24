@@ -8,6 +8,54 @@
     },
     {
       "path": "./apps/access-prime-project"
+    },
+    {
+      "path": "./api-gateway-e2e"
+    },
+    {
+      "path": "./api-gateway"
+    },
+    {
+      "path": "./user-service-e2e"
+    },
+    {
+      "path": "./user-service"
+    },
+    {
+      "path": "./event-service-e2e"
+    },
+    {
+      "path": "./event-service"
+    },
+    {
+      "path": "./ticket-service-e2e"
+    },
+    {
+      "path": "./ticket-service"
+    },
+    {
+      "path": "./notification-service-e2e"
+    },
+    {
+      "path": "./notification-service"
+    },
+    {
+      "path": "./edge-validator-e2e"
+    },
+    {
+      "path": "./edge-validator"
+    },
+    {
+      "path": "./dto"
+    },
+    {
+      "path": "./dto"
+    },
+    {
+      "path": "./tenant"
+    },
+    {
+      "path": "./shared"
     }
   ]
 }

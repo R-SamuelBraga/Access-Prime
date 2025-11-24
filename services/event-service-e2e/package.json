@@ -1,0 +1,26 @@
+{
+  "name": "@access-prime-project/event-service-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@access-prime-project/event-service"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "event-service-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@access-prime-project/event-service:build",
+          "@access-prime-project/event-service:serve"
+        ]
+      }
+    }
+  }
+}

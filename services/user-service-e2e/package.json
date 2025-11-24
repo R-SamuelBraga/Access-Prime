@@ -1,0 +1,26 @@
+{
+  "name": "@access-prime-project/user-service-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@access-prime-project/user-service"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "user-service-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@access-prime-project/user-service:build",
+          "@access-prime-project/user-service:serve"
+        ]
+      }
+    }
+  }
+}

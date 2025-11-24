@@ -1,0 +1,26 @@
+{
+  "name": "@access-prime-project/edge-validator-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@access-prime-project/edge-validator"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "edge-validator-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@access-prime-project/edge-validator:build",
+          "@access-prime-project/edge-validator:serve"
+        ]
+      }
+    }
+  }
+}
